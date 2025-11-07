@@ -1,4 +1,5 @@
 Entity	Entity Type	Entity Subtype	Code	Remarks
+Unspecified			000000
 Signal Intercept	Signal Intercept		110000	Reserved for hierarchical purposes.
 	Communications		110100
 	Jammer		110200

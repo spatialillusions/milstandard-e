@@ -1,4 +1,5 @@
 Second Modifier	Category	Code	Remarks
+Unspecified		00
 Short Range	Missile Range	01	1000km or less.
 Medium Range	Missile Range	02	1000km to 3500km.
 Intermediate Range	Missile Range	03	1000km to 3500km.

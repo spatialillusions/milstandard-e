@@ -1,4 +1,5 @@
 Entity	Entity Type	Entity Subtype	Code	Remarks
+Unspecified			000000
 Military			110000	Reserved for hierarchical purposes.
 	Fixed Wing		110100
 		Medical Evacuation (MEDEVAC)	110101

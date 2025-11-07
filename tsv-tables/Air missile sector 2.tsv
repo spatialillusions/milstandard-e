@@ -1,4 +1,5 @@
 Second Modifier	Category	Code	Remarks
+Unspecified		00
 Air	Missile Destination	01
 Surface	Missile Destination	02
 Subsurface	Missile Destination	03
