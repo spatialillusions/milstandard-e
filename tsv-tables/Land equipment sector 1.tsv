@@ -1,4 +1,5 @@
 First Modifier	Category	Code	Remarks
+Unspecified		00
 Biological	Sensor Type	01
 {Disused}		02
 Early Warning Radar	Sensor Type	03

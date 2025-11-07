@@ -1,4 +1,5 @@
 Entity	Entity Type	Entity Subtype	Code	Remarks
+Unspecified			000000
 Civilian			110000	Reserved for hierarchical purposes.
 	Environmental Protection		110100
 	Government Organization		110200

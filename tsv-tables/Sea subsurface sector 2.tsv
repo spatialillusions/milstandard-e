@@ -1,4 +1,5 @@
 Second Modifier	Category	Code	Remarks
+Unspecified		00
 Air Independent Propulsion	Ship Propulsion	01	Used with Submarine entity type only.
 Diesel Electric, General	Ship Propulsion	02	Used with Submarine entity type only.
 Diesel – Type 1	Ship Propulsion	03	Used with Submarine entity type only.
