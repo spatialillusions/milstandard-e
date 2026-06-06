@@ -42,10 +42,10 @@ Movement and Maneuver			120000	Reserved for hierarchical purposes.
 	Infantry		121100
 		Amphibious	121101
 		Armored/Mechanized/Tracked	121102
-		Main Gun System 	121103
+		Main Gun System Infantry	121103
 		Motorized 	121104
 		Infantry Fighting Vehicle	121105
-		Mobile Gun System	121106
+		Main Gun System	121106
 	Observer		121200
 	Reconnaissance/Cavalry/Scout		121300
 		Reconnaissance and Surveillance	121301
