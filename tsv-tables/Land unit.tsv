@@ -6,7 +6,7 @@ Command and Control			110000	Reserved for Amplifier field Special Headquarters.
 	Information Operations		110400
 	Liaison		110500
 		Reconnaissance and Liaison Element	110501
-	Military Information Support Operations (MISO)		110600
+	Psychological Operation		110600
 		Broadcast Transmitter Antennae	110601
 	Radio		110700
 	Radio Relay		110800
@@ -26,11 +26,11 @@ Movement and Maneuver			120000	Reserved for hierarchical purposes.
 	Air Assault with Organic Lift		120100
 	Air Traffic Services/Airfield Operations		120200
 	{Disused}		120300
-	Antitank/Antiarmor		120400
+	Anti-armour		120400
 		Armored	120401
 		Motorized	120402
-	Armor /Mechanized		120500
-		Reconnaissance/Cavalry/Scout	120501
+	Armour		120500
+		Reconnaissance/Cavalry	120501
 		Amphibious	120502
 	Army Aviation/Aviation Rotary Wing		120600
 		Reconnaissance	120601
@@ -41,13 +41,13 @@ Movement and Maneuver			120000	Reserved for hierarchical purposes.
 	Combined Arms		121000
 	Infantry		121100
 		Amphibious	121101
-		Armored/Mechanized/Tracked	121102
-		Main Gun System 	121103
+		Armoured/Tracked	121102
+		Main Gun System, Infantry/Heavy Weapon	121103
 		Motorized 	121104
-		Infantry Fighting Vehicle	121105
-		Mobile Gun System	121106
+		Mechanised Infantry with Main Gun System/Heavy Weapon	121105
+		Main Gun System/Heavy Weapon	121106
 	Observer		121200
-	Reconnaissance/Cavalry/Scout		121300
+	Reconnaissance/Cavalry		121300
 		Reconnaissance and Surveillance	121301
 		Marine	121302
 		Motorized	121303
@@ -56,13 +56,14 @@ Movement and Maneuver			120000	Reserved for hierarchical purposes.
 	Surveillance		121600
 	Special Forces		121700
 	Special Operations Forces (SOF)		121800
-		Fixed Wing MISO	121801
+		Fixed Wing PSYOPS	121801
 		Ground	121802
 		{Disused}	121803
 		{Disused}	121804
 		Underwater Demolition	121805
 	Unmanned Aerial Systems		121900
 	Ranger		122000
+	Combined Combat Unit		122100
 Fires			130000	Reserved for hierarchical purposes.
 	Air Defense		130100
 		Main Gun System	130101
@@ -70,6 +71,8 @@ Fires			130000	Reserved for hierarchical purposes.
 		Air and Missile Defense	130103
 	Air/Land Naval Gunfire Liaison		130200
 	Field Artillery		130300
+		Self-Propelled Artillery	130301
+		Reconnaissance 	130303
 	Field Artillery Observer		130400
 	Joint Fire Support		130500
 	Meteorological		130600
@@ -83,8 +86,8 @@ Protection			140000	Reserved for hierarchical purposes.
 		{Disused}	140101
 		Motorized	140102
 		Reconnaissance	140103
-		{Disused}	140104
-		Reconnaissance Equipped	140105
+		Reconnaissance Armoured	140104
+		Reconnaissance Motorised	140105
 		Chemical, Biological, Radiological, Nuclear, and High-Yield Explosives	140106
 	Combat Support (Maneuver Enhancement)		140200
 	Criminal Investigation Division		140300
@@ -92,12 +95,12 @@ Protection			140000	Reserved for hierarchical purposes.
 	Dog		140500
 	Drilling		140600
 	Engineer		140700
-		Mechanized	140701
+		Armour	140701
 		Motorized	140702
 		Reconnaissance	140703
 	Explosive Ordnance Disposal (EOD)		140800
 	Field Camp Construction		140900
-	Fire Fighting/Fire Protection		141000
+	Fire Fighting		141000
 	Geospatial Support/Geospatial Information Support		141100
 	Military Police		141200
 	Mine		141300
@@ -111,19 +114,19 @@ Protection			140000	Reserved for hierarchical purposes.
 		Isolated Personnel	141801
 	{Disused}		141900
 	Shore Patrol/Security Police		142000
-	Topographic/Geospatial		142100
+	Geospatial Information		142100
 	Missile Defense		142200
 Intelligence			150000	Reserved for hierarchical purposes.
 	Analysis		150100
 	Counterintelligence		150200
 	Direction Finding		150300
-	Electronic Ranging		150400
-	Electronic Warfare		150500
+	Ranging		150400
+	Electromagnetic Warfare		150500
 		Analysis	150501
 		Direction Finding	150502
 		Intercept	150503
-		Jamming	150504
-		Search	150505
+		Jamming	150504	Not part of APP-06E V2
+		Search	150505	Not part of APP-06E V2
 	Intercept (Search and Recording)		150600
 	Interrogation		150700
 	Jamming		150800
@@ -149,7 +152,7 @@ Sustainment			160000
 	Medical		161300
 	Medical Treatment Facility		161400
 	Morale, Welfare and Recreation		161500
-	Mortuary Affairs		161600
+	Mortuary Affairs/Graves Registration		161600
 	Multiple Classes of Supply		161700
 	NATO Supply Class I		161800
 	NATO Supply Class II		161900
@@ -212,4 +215,4 @@ Law Enforcement			200000
 	Coast Guard		201100
 	US Marshals Service		201200
 	Internal Security Force		201300
-Cyber			210000
+Cyberspace Operation			210000
