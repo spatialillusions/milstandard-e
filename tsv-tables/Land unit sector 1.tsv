@@ -98,3 +98,10 @@ Corps	Support Level	96
 {Disused}		97
 Headquarters or Headquarters Staff Element		98
 Multi-Domain Operations	Capability	99
+Direction Finding	Capability	A0
+Electric Generation	Capability	A1
+General Engineering Support	Capability	A2
+Interception	Capability	A3
+Intermodal	Capability	A4
+Non-Combatant Generic Vessel	Capability	A6
+Search	Capability	A7
